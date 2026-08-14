@@ -1,0 +1,26 @@
+topic_id,title,domain,description,tech_stack,difficulty,duration
+T001,AI Chatbot for Student Support,Education,Intelligent chatbot that answers student questions using natural language processing,Python NLP Transformers Flask,Intermediate,4 weeks
+T002,Student Performance Prediction,Education,Predict student academic performance using machine learning,Python Pandas Scikit-learn XGBoost,Intermediate,5 weeks
+T003,Healthcare Disease Prediction,Healthcare,Predict possible diseases from patient symptoms using machine learning,Python Pandas Scikit-learn,Intermediate,5 weeks
+T004,Medical Image Classification,Healthcare,Classify medical images using deep learning,Python TensorFlow CNN OpenCV,Advanced,8 weeks
+T005,Sentiment Analysis System,Social Media,Analyze positive negative and neutral opinions from text,Python NLP NLTK Scikit-learn,Beginner,3 weeks
+T006,Fake News Detection,Social Media,Detect potentially misleading news articles using NLP and machine learning,Python NLP TF-IDF Scikit-learn,Intermediate,4 weeks
+T007,Movie Recommendation System,Entertainment,Recommend movies based on user preferences and content similarity,Python Pandas Scikit-learn Recommendation,Intermediate,4 weeks
+T008,E-Commerce Product Recommendation,E-Commerce,Recommend products based on customer interests and product descriptions,Python Pandas TF-IDF Scikit-learn,Intermediate,5 weeks
+T009,Fraud Transaction Detection,Finance,Identify suspicious financial transactions using machine learning,Python Pandas Scikit-learn XGBoost,Advanced,6 weeks
+T010,Stock Price Trend Prediction,Finance,Analyze historical market data and predict future price trends,Python Pandas Time Series Scikit-learn,Advanced,7 weeks
+T011,Customer Support Ticket Classifier,Customer Service,Automatically categorize customer support messages using NLP,Python NLP TF-IDF Scikit-learn,Beginner,3 weeks
+T012,Resume Screening System,Human Resources,Match resumes with job requirements using natural language processing,Python NLP TF-IDF Scikit-learn,Intermediate,4 weeks
+T013,Smart Agriculture Monitoring,Agriculture,Monitor agricultural conditions and provide intelligent recommendations using IoT and AI,Python IoT TensorFlow Raspberry Pi,Advanced,7 weeks
+T014,Crop Disease Detection,Agriculture,Detect crop diseases from plant images using computer vision,Python OpenCV TensorFlow CNN,Advanced,8 weeks
+T015,Traffic Sign Recognition,Automotive,Recognize road traffic signs using computer vision and deep learning,Python OpenCV TensorFlow CNN,Advanced,8 weeks
+T016,Real-Time Object Detection,Computer Vision,Detect and classify objects in real-time using computer vision,Python OpenCV YOLO TensorFlow,Advanced,8 weeks
+T017,Face Mask Detection,Computer Vision,Detect whether people are wearing protective masks using computer vision,Python OpenCV TensorFlow CNN,Intermediate,4 weeks
+T018,Energy Consumption Prediction,Energy,Predict future electricity consumption using historical time-series data,Python Pandas Time Series Scikit-learn,Intermediate,5 weeks
+T019,House Price Prediction,Real Estate,Predict property prices using location and property features,Python Pandas Scikit-learn Regression,Beginner,3 weeks
+T020,Employee Attrition Prediction,Human Resources,Predict employee turnover using machine learning and employee data,Python Pandas Scikit-learn XGBoost,Intermediate,4 weeks
+T021,Email Spam Detection,NLP,Classify emails as spam or legitimate using text classification,Python NLP NLTK TF-IDF Scikit-learn,Beginner,3 weeks
+T022,Text Summarization System,NLP,Generate concise summaries from long documents using natural language processing,Python NLP Transformers NLTK,Advanced,6 weeks
+T023,Voice Command Assistant,Artificial Intelligence,Create an assistant that understands and responds to voice commands,Python Speech Recognition NLP Transformers,Advanced,6 weeks
+T024,Customer Review Analyzer,E-Commerce,Analyze customer reviews and identify common opinions and sentiments,Python NLP Pandas NLTK Scikit-learn,Beginner,3 weeks
+T025,Personalized Learning Recommendation,Education,Recommend learning resources based on student skills interests and goals,Python NLP TF-IDF Scikit-learn Recommendation,Intermediate,5 weeks
